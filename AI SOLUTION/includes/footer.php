@@ -49,7 +49,7 @@ $root_prefix = $is_admin_path ? '../' : './';
                     </li>
                     <li class="footer-contact-item">
                         <i class="bi bi-telephone-fill"></i>
-                        <span>+44 191 123 4567</span>
+                        <span>+977 9800000000</span>
                     </li>
                 </ul>
             </div>
